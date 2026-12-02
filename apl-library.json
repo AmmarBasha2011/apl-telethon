@@ -1,0 +1,20 @@
+{
+  "name": "telethon",
+  "package": "telethon",
+  "version": "1.0.0",
+  "title": "مكتبة telethon — عميل تيليجرام للغة APL",
+  "description": "عميل تيليجرام. كلمات عربية للغة APL تلف حزمة telethon.",
+  "entry": "telethon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telethon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "telethon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-telethon"
+}
